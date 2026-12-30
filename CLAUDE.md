@@ -10,7 +10,7 @@ A GitHub profile README. `README.md` is the only deliverable, and `assets/` hold
 
 - `Kigrok/Kigrok` and `venvk/venvk` are the same repository: the account is now `venvk`, and GitHub redirects the old name. The `origin` remote still uses `Kigrok`.
 - Pill images load from `https://raw.githubusercontent.com/venvk/venvk/main/assets/`. A new SVG shows up in the README only once it is on `main`.
-- Project links in the README still use `github.com/Kigrok/...`.
+- Use `venvk` in new project links. Nexul's links still use `Kigrok` and rely on the redirect.
 
 ## README format
 
